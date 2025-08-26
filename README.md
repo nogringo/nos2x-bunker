@@ -16,7 +16,7 @@ To run the plugin from this code:
 
 ```
 git clone https://github.com/nogringo/nos2x-bunker
-cd nos2x
+cd nos2x-bunker
 npm i
 ./build.js prod
 ```
